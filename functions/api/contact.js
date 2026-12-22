@@ -38,8 +38,8 @@ export async function onRequestPost(context) {
     );
   }
 
-  const token = env.TELEGRAM_BOT_TOKEN;
-  const chatId = env.TELEGRAM_CHAT_ID;
+  const token = String(env.TELEGRAM_BOT_TOKEN || '').trim();
+  const chatId = String(env.TELEGRAM_CHAT_ID || '').trim();
 
   if (!token || !chatId) {
     return jsonResponse(
@@ -71,8 +71,12 @@ export async function onRequestPost(context) {
     );
 
     if (!telegramRes.ok) {
+      const tgErr = await telegramRes.json().catch(() => ({}));
       return jsonResponse(
-        { error: 'No se pudo entregar el mensaje en este momento.' },
+        {
+          error: 'No se pudo entregar el mensaje en este momento.',
+          detail: tgErr.description || `HTTP ${telegramRes.status}`
+        },
         502
       );
     }
