@@ -19,20 +19,6 @@ const EXPERIENCE_CARDS = [
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>`
   },
   {
-    id: 'sqa-qa',
-    period: 'Sep 2024 – Mar 2025',
-    title: 'Analista QA Bancario',
-    company: 'SQA S.A. · Banco de Bogotá',
-    summary:
-      'Diseño y ejecución de pruebas funcionales y de regresión para aplicaciones críticas del sector financiero.',
-    details: [
-      'Diseño, documentación y ejecución de casos de prueba funcionales y regresiones en aplicaciones críticas bancarias.',
-      'Identificación, reporte y seguimiento del ciclo de vida de bugs junto a los equipos de desarrollo.',
-      'Participación activa en ceremonias ágiles Scrum (Sprint Planning, Daily Meetings y Retrospectivas).'
-    ],
-    icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>`
-  },
-  {
     id: 'sicte-telecom',
     period: 'Ago 2025 – Feb 2026',
     title: 'Infraestructura & Redes',
@@ -45,6 +31,20 @@ const EXPERIENCE_CARDS = [
       'Soporte técnico especializado y gestión de requerimientos críticos asegurando continuidad del servicio.'
     ],
     icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"></circle><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"></path></svg>`
+  },
+  {
+    id: 'sqa-qa',
+    period: 'Sep 2024 – Mar 2025',
+    title: 'Analista QA Bancario',
+    company: 'SQA S.A. · Banco de Bogotá',
+    summary:
+      'Diseño y ejecución de pruebas funcionales y de regresión para aplicaciones críticas del sector financiero.',
+    details: [
+      'Diseño, documentación y ejecución de casos de prueba funcionales y regresiones en aplicaciones críticas bancarias.',
+      'Identificación, reporte y seguimiento del ciclo de vida de bugs junto a los equipos de desarrollo.',
+      'Participación activa en ceremonias ágiles Scrum (Sprint Planning, Daily Meetings y Retrospectivas).'
+    ],
+    icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>`
   },
   {
     id: 'educacion',
