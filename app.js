@@ -75,8 +75,10 @@ const PROJECTS = [
       'Stack contenedorizado con Docker Compose listo para producción.'
     ],
     stack: ['Vue 3', 'FastAPI', 'PostgreSQL', 'PostGIS', 'WebSockets', 'Docker'],
+    demoUrl: 'https://ruta.xbernxl.site',
     repoUrl: 'https://github.com/xbernxxl/ruta-segura',
-    visual: 'ruta'
+    image: './assets/ruta-segura.jpg',
+    imageAlt: 'Captura de Ruta Segura mostrando el mapa interactivo de Bogotá con zonas de riesgo'
   },
   {
     id: 'motel-map',
@@ -91,60 +93,12 @@ const PROJECTS = [
       'Despliegue con Docker y proxy inverso Nginx.'
     ],
     stack: ['Angular 19', 'Ionic 8', 'Node.js', 'Express', 'MariaDB', 'Docker'],
+    demoUrl: 'https://motel.xbernxl.site/login',
     repoUrl: 'https://github.com/xbernxxl/motel-map',
-    visual: 'motel'
+    image: './assets/motel-map.jpg',
+    imageAlt: 'Captura de la pantalla de inicio de sesión de Motel Map'
   }
 ];
-
-function getProjectVisual(type) {
-  if (type === 'ruta') {
-    return `
-      <svg viewBox="0 0 600 360" fill="none" role="img" aria-label="Vista previa estilizada de Ruta Segura">
-        <rect width="600" height="360" fill="#0d081c"/>
-        <rect x="20" y="20" width="560" height="320" rx="12" fill="#16102b" stroke="#2f2352"/>
-        <rect x="20" y="20" width="560" height="36" rx="12" fill="#1f163b"/>
-        <circle cx="42" cy="38" r="5" fill="#f87171"/>
-        <circle cx="60" cy="38" r="5" fill="#facc15"/>
-        <circle cx="78" cy="38" r="5" fill="#4ade80"/>
-        <g stroke="#261c45" stroke-width="1">
-          <path d="M20 120h560M20 180h560M20 240h560"/>
-          <path d="M120 56v284M220 56v284M320 56v284M420 56v284M500 56v284"/>
-        </g>
-        <circle cx="380" cy="176" r="72" fill="#ef4444" fill-opacity="0.14"/>
-        <circle cx="380" cy="176" r="36" fill="#ef4444" fill-opacity="0.26"/>
-        <path d="M84 278 C 180 264, 210 206, 292 194 S 430 218, 520 108" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/>
-        <circle cx="84" cy="278" r="9" fill="#34d399" stroke="#0d081c" stroke-width="3"/>
-        <circle cx="380" cy="176" r="8" fill="#f87171" stroke="#0d081c" stroke-width="3"/>
-        <circle cx="520" cy="108" r="9" fill="#38bdf8" stroke="#0d081c" stroke-width="3"/>
-        <rect x="44" y="82" width="168" height="62" rx="10" fill="#100b21" fill-opacity="0.92" stroke="#6d28d9"/>
-        <rect x="60" y="100" width="88" height="8" rx="4" fill="#c4b5fd"/>
-        <rect x="60" y="118" width="128" height="7" rx="3.5" fill="#3d2d6b"/>
-      </svg>`;
-  }
-
-  if (type === 'motel') {
-    return `
-      <svg viewBox="0 0 600 360" fill="none" role="img" aria-label="Vista previa estilizada de Motel Map">
-        <rect width="600" height="360" fill="#0d081c"/>
-        <rect x="20" y="20" width="560" height="320" rx="12" fill="#16102b" stroke="#2f2352"/>
-        <g stroke="#241b40" stroke-width="1">
-          <path d="M20 110h560M20 180h560M20 250h560"/>
-          <path d="M150 20v320M300 20v320M450 20v320"/>
-        </g>
-        <circle cx="300" cy="180" r="118" fill="#7c3aed" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.38" stroke-dasharray="6 6"/>
-        <circle cx="300" cy="180" r="70" fill="#6366f1" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.5"/>
-        <circle cx="300" cy="180" r="12" fill="#c4b5fd" stroke="#0d081c" stroke-width="4"/>
-        <rect x="116" y="88" width="96" height="44" rx="10" fill="#1e1538" stroke="#a78bfa"/>
-        <text x="164" y="115" text-anchor="middle" fill="#ede9fe" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">0.8 km</text>
-        <rect x="386" y="112" width="96" height="44" rx="10" fill="#1e1538" stroke="#38bdf8"/>
-        <text x="434" y="139" text-anchor="middle" fill="#e0f2fe" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">1.4 km</text>
-        <rect x="170" y="232" width="96" height="44" rx="10" fill="#1e1538" stroke="#a78bfa"/>
-        <text x="218" y="259" text-anchor="middle" fill="#ede9fe" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">2.1 km</text>
-      </svg>`;
-  }
-
-  return '';
-}
 
 const experienceGrid = document.getElementById('experienceGrid');
 const featuredStack = document.getElementById('featuredStack');
@@ -198,13 +152,24 @@ function renderProjects() {
           </ul>
           <div class="fp-actions">
             <button type="button" class="btn btn-sm" data-project-id="${project.id}">Ver detalles</button>
+            ${project.demoUrl
+        ? `<a href="${project.demoUrl}" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Ver demo ↗</a>`
+        : ''
+      }
             ${project.repoUrl
         ? `<a href="${project.repoUrl}" class="btn btn-subtle btn-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>`
         : ''
       }
           </div>
         </div>
-        <div class="fp-visual">${getProjectVisual(project.visual)}</div>
+        <div class="fp-visual">
+          ${project.demoUrl
+        ? `<a href="${project.demoUrl}" class="fp-visual-link" target="_blank" rel="noopener noreferrer" aria-label="Abrir demo de ${project.title}">
+                <img src="${project.image}" alt="${project.imageAlt}" width="1280" height="800" loading="lazy" />
+              </a>`
+        : `<img src="${project.image}" alt="${project.imageAlt}" width="1280" height="800" loading="lazy" />`
+      }
+        </div>
       </article>`
   ).join('');
 
@@ -259,8 +224,12 @@ function openProjectModal(id) {
       </div>
     `,
     `
+      ${project.demoUrl
+      ? `<a href="${project.demoUrl}" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Ver demo ↗</a>`
+      : ''
+    }
       ${project.repoUrl
-      ? `<a href="${project.repoUrl}" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>`
+      ? `<a href="${project.repoUrl}" class="btn btn-subtle btn-sm" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>`
       : ''
     }
       <button type="button" class="btn btn-sm" id="modalDismiss">Cerrar</button>

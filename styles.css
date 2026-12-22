@@ -713,10 +713,25 @@ ul {
   background: #0d081c;
 }
 
-.fp-visual svg {
+.fp-visual svg,
+.fp-visual img {
   width: 100%;
   height: auto;
   display: block;
+  object-fit: cover;
+}
+
+.fp-visual-link {
+  display: block;
+  overflow: hidden;
+}
+
+.fp-visual-link img {
+  transition: transform 240ms ease;
+}
+
+.fp-visual-link:hover img {
+  transform: scale(1.02);
 }
 
 /* ==========================================================================
