@@ -203,6 +203,48 @@
       </div>
     </section>
 
+    <!-- Infraestructura y despliegue propio -->
+    <section class="section" id="infraestructura">
+      <div class="container">
+        <div class="section-head">
+          <h2>Infraestructura &amp; Despliegue</h2>
+          <p>Cómo llevo mis proyectos a producción de forma segura, reproducible y sin exponer puertos innecesarios.</p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <h3>Servidor &amp; Contenedores</h3>
+            <p class="stack-desc">Entorno Debian autoalojado con servicios aislados y reinicio automático mediante Docker Compose.</p>
+            <div class="chip-list">
+              <span class="tech-chip"><span class="chip-dot linux"></span>Debian Linux</span>
+              <span class="tech-chip"><span class="chip-dot docker"></span>Docker Compose</span>
+              <span class="tech-chip"><span class="chip-dot linux"></span>Nginx</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <h3>Red Segura &amp; Acceso</h3>
+            <p class="stack-desc">Publicación HTTPS con Cloudflare Tunnel, SSH en navegador protegido con Zero Trust y red privada.</p>
+            <div class="chip-list">
+              <span class="tech-chip"><span class="chip-dot api"></span>Cloudflare Tunnel</span>
+              <span class="tech-chip"><span class="chip-dot pg"></span>Zero Trust Access</span>
+              <span class="tech-chip"><span class="chip-dot vue"></span>Tailscale</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <h3>Edge &amp; Automatización</h3>
+            <p class="stack-desc">Sitio estático 24/7 con despliegue continuo desde GitHub y formulario serverless conectado a Telegram.</p>
+            <div class="chip-list">
+              <span class="tech-chip"><span class="chip-dot js"></span>Cloudflare Pages</span>
+              <span class="tech-chip"><span class="chip-dot git"></span>CI/CD con GitHub</span>
+              <span class="tech-chip"><span class="chip-dot node"></span>Pages Functions</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Contacto -->
     <section class="section section-alt contact-section" id="contacto">
       <div class="container contact-panel">
@@ -278,6 +320,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=6"></script>
+  <script src="./app.js?v=7"></script>
 </body>
 </html>

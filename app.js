@@ -87,10 +87,10 @@ const PROJECTS = [
     description:
       'Plataforma web móvil para georreferenciar, comparar y reservar alojamientos cercanos en tiempo real. Prioriza la privacidad, tarifas claras y un flujo de reserva rápido sin llamadas.',
     highlights: [
-      'Mapa interactivo con cálculo de distancia en kilómetros y listado por proximidad.',
-      'API RESTful en Node.js + Express conectada a base de datos relacional MariaDB.',
-      'Registro e inicio de sesión con perfil e historial de reservas.',
-      'Despliegue con Docker y proxy inverso Nginx.'
+      'Mapa interactivo con pines estilo Google Maps, geolocalización rápida y cálculo de distancia.',
+      'Selector de fecha tipo tira de días, planes por horas/noche y generación de pase QR digital.',
+      'Compresión automática de fotos a WebP en el cliente (máx. 1280px) y temas claro/oscuro.',
+      'API RESTful en Node.js + Express con MariaDB, desplegada con Docker Compose y Nginx.'
     ],
     stack: ['Angular 19', 'Ionic 8', 'Node.js', 'Express', 'MariaDB', 'Docker'],
     demoUrl: 'https://motel.xbernxl.site/login',
