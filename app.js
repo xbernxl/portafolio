@@ -77,7 +77,7 @@ const PROJECTS = [
     stack: ['Vue 3', 'FastAPI', 'PostgreSQL', 'PostGIS', 'WebSockets', 'Docker'],
     demoUrl: 'https://ruta.xbernxl.site',
     repoUrl: 'https://github.com/xbernxl/ruta-segura',
-    image: './assets/ruta-segura.jpg',
+    image: './assets/ruta-segura.jpg?v=2',
     imageAlt: 'Captura de Ruta Segura mostrando el mapa interactivo de Bogotá con zonas de riesgo'
   },
   {
@@ -95,8 +95,8 @@ const PROJECTS = [
     stack: ['Angular 19', 'Ionic 8', 'Node.js', 'Express', 'MariaDB', 'Docker'],
     demoUrl: 'https://motel.xbernxl.site/login',
     repoUrl: 'https://github.com/xbernxl/motel-map',
-    image: './assets/motel-map.jpg',
-    imageAlt: 'Captura de la pantalla de inicio de sesión de Motel Map'
+    image: './assets/motel-map.jpg?v=2',
+    imageAlt: 'Vista previa de Motel Map mostrando mapa interactivo con tarifas y tarjeta de reserva'
   }
 ];
 
