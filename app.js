@@ -115,6 +115,24 @@ const PROJECTS = [
     repoUrl: 'https://github.com/xbernxl/server-status',
     image: './assets/server-status.jpg?v=1',
     imageAlt: 'Vista previa del panel de monitoreo xbernxl Status mostrando métricas, gráfica y estado Docker'
+  },
+  {
+    id: 'jobs-radar',
+    kicker: 'Proyecto Destacado · Automatización',
+    title: 'xbernxl // Jobs Radar',
+    description:
+      'Radar de ofertas tech remotas y LATAM que consulta APIs públicas en vivo, calcula un Match Score contra mi stack técnico y envía alertas anti-spam a Telegram.',
+    highlights: [
+      'Backend ligero en Python sin dependencias externas consumiendo Remotive, Jobicy y Arbeitnow con caché.',
+      'Motor de Match Score (0–100%) ponderado por stack (Vue, Angular, Node, Python, FastAPI, Docker, QA).',
+      'Filtros por tecnología, modo remoto/LATAM, favoritos persistidos en localStorage y búsqueda instantánea.',
+      'Alertas opcionales a Telegram con registro persistente de ofertas vistas para evitar duplicados.'
+    ],
+    stack: ['Python', 'JavaScript', 'REST APIs', 'Telegram Bot', 'Docker'],
+    demoUrl: 'https://jobs.xbernxl.site',
+    repoUrl: 'https://github.com/xbernxl/jobs-radar',
+    image: './assets/jobs-radar.jpg?v=1',
+    imageAlt: 'Vista previa de Jobs Radar mostrando ofertas tech filtradas con Match Score y estado de alertas Telegram'
   }
 ];
 
