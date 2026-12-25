@@ -97,6 +97,24 @@ const PROJECTS = [
     repoUrl: 'https://github.com/xbernxl/motel-map',
     image: './assets/motel-map.jpg?v=2',
     imageAlt: 'Vista previa de Motel Map mostrando mapa interactivo con tarifas y tarjeta de reserva'
+  },
+  {
+    id: 'server-status',
+    kicker: 'Proyecto Destacado · DevOps',
+    title: 'xbernxl // Status',
+    description:
+      'Panel propio de monitoreo en tiempo real para servidor Debian y contenedores Docker. Muestra CPU, RAM, disco, uptime, gráfica histórica en vivo y verificación HTTPS con latencia.',
+    highlights: [
+      'Backend ligero en Python sin dependencias externas leyendo /proc y el socket de Docker.',
+      'Gráfica en vivo en Canvas con las últimas muestras de CPU y memoria RAM.',
+      'Comprobación HTTPS automática con latencia en milisegundos para todos los dominios.',
+      'Desplegado con Docker Compose detrás de Cloudflare Tunnel en servidor Debian.'
+    ],
+    stack: ['Python', 'Docker', 'Linux', 'Canvas', 'Cloudflare Tunnel'],
+    demoUrl: 'https://status.xbernxl.site',
+    repoUrl: 'https://github.com/xbernxl/server-status',
+    image: './assets/server-status.jpg?v=1',
+    imageAlt: 'Vista previa del panel de monitoreo xbernxl Status mostrando métricas, gráfica y estado Docker'
   }
 ];
 
